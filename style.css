@@ -1,0 +1,254 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: 0px 2px 5px black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;      
+    background: white; 
+    z-index: 1000;
+}
+
+.logo{
+    width: 50%;
+    height: 50px;
+    display: flex;
+    
+}
+
+.logo a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    margin: 30px 0px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.items{
+    width: 50%;
+    height: 50px;
+    display: flex;
+    justify-content:right;
+    gap: 50px;
+    margin-top: 15px;
+}
+
+ .items a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    justify-content: right;
+}
+
+img{
+    margin-top: 115px;
+}
+
+.main-img{
+    position: relative;
+    width: 100%;
+    height: 750px; /* important */
+    background-image: url("https://www.w3schools.com/w3images/architect.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.main-img img{
+    width: 100%;
+    display: block;
+}
+
+.hero{
+    position: absolute;
+    top: 50%;
+    left: 46%;
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    
+}
+
+.logo-box{
+    background-color: rgba(0,0,0,0.7);
+    padding: 10px 15px;
+}
+
+.logo-text{
+    margin-left: 10px;
+}
+
+.projects{
+    font-size: 30px;
+    margin-left: 20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 400; 
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.g-1 {
+    width: 350px;
+    margin-left: 20px;
+    padding: 0px;
+    margin-top: 20px;
+}
+
+.card
+{
+    position: relative;
+}
+
+.label{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    font-size: 18px;
+}
+
+.info h2{
+    margin-left: 20px;
+    margin-bottom:20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.info p{
+    margin-left: 20px;
+    margin-bottom:20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.images{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.images{
+    display: flex;
+     flex-wrap: wrap;
+     gap: 10px;
+} 
+
+
+.jhon {
+    width: 23%;
+    height: 450px;
+     margin-left: 50px;
+     margin-bottom: 40px;
+}
+
+.jane{
+  width: 23%;
+    height: 450px;
+}
+
+.mike{
+     width: 23%;
+    height: 450px;
+
+}
+
+.Dan{
+     width: 23%;
+    height: 450px;
+
+}
+.images img{
+    width: 100%;
+}
+
+.images h4{
+    margin: 10px 15px;
+    font-size: 20px;
+}
+
+.images h5{
+    margin: 12px 15px;
+    font-size: 15px;
+    
+}
+
+.images p {
+    font-size: 15px;
+    margin-left: 15px;
+     line-height: 30px;
+    letter-spacing: 2px;
+}
+
+.images button{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(231, 229, 229);
+    border: none;
+}
+.footer{
+    width: 90%;
+    margin-top: 80px;
+   height: 420px;
+    
+}
+
+.footer h2{
+    margin: 10px 50px; 
+    font-family: "Poppins", sans-serif;
+    font-size: 55px;
+    color: #000000;
+}
+
+.footer p {
+     margin: 10px 50px; 
+     font-family: 'Poppins';
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 2px;
+}
+
+input{
+    width: 100%;
+    margin-left: 50px;
+    height: 40px;
+}
+
+label{
+     margin-left: 50px;
+}
+
+.send{
+    width: 20%;
+    margin-left: 50px;
+    height: 40px;
+    background-color: #000000;
+    margin-bottom: 100px;
+    border: none;
+    color: aliceblue;
+}
+
+.foot{
+    width: 100%;
+    height: 100px;
+    background-color: #000000;
+    color: white;
+    margin-top: 10px;
+    display: flex;
+    justify-content:center;
+
+}
+
+.foot .creator {
+    margin-top: 40px;
+}
